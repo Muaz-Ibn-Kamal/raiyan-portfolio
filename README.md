@@ -81,6 +81,8 @@ Current Chrome, Edge, Firefox and Safari (desktop and mobile). Browsers without 
 
 ## Credits and licence
 
+© 2026 Raiyan Islam Rafi. All rights reserved. Made by [Muaz Ibn Kamal](https://github.com/Muaz-Ibn-Kamal).
+
 - Code: MIT, see [LICENSE](LICENSE).
 - 3D model: [“Nissan GT-R”](https://sketchfab.com/3d-models/nissan-gt-r-5f5781614c6f4ff4b7cb1d3cff9d931c) by [iSteven](https://sketchfab.com/OneSteven), licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Attribution is shown in the site footer. **Non-commercial use only**: fine for a personal portfolio; replace the model before using this in a paid or commercial product.
 - Fonts: Barlow Condensed and Source Sans 3 (SIL Open Font License), self-hosted via Fontsource.

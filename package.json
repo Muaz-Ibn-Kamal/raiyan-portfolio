@@ -9,6 +9,9 @@
     "optimize:model": "node scripts/optimize-model.mjs"
   },
   "author": "Raiyan Islam Rafi",
+  "contributors": [
+    "Muaz Ibn Kamal (https://github.com/Muaz-Ibn-Kamal)"
+  ],
   "license": "MIT",
   "dependencies": {
     "@fontsource/barlow-condensed": "^5.3.1",
