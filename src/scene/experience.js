@@ -90,7 +90,7 @@ export async function createExperience(o) {
     // Slide the picture sideways (desktop) or up (phone) so the car sits beside the panel.
     const w = window.innerWidth;
     const h = window.innerHeight;
-    const shift = keyframe(K.shift, cur) * Math.min(1, Math.max(0.7, w / 1400));
+    const shift = keyframe(K.shift, cur) * Math.min(1, Math.max(0.85, w / 1400));
     if (w < 700) camera.setViewOffset(w, h, 0, (Math.min(1, cur) * 0.4 - 0.22) * h, w, h);
     else camera.setViewOffset(w, h, shift * w, 0, w, h);
 

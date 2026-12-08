@@ -58,3 +58,8 @@ html:not(.gl) :is(.gl-canvas, .track, .gl-only, .tip, .steps, .paint) { display:
   .gl .hint { display: none; }
   .gl .credits { font-size: 13px; top: calc(64px + var(--safe-top)); bottom: auto; padding: 0 16px; }
 }
+
+/* Medium screens (small laptops, tablets in landscape): shrink the name so the car doesn't cover it. */
+@media (min-width: 701px) and (max-width: 1100px) {
+  .gl .hero h1 { font-size: clamp(56px, 8.5vw, 96px); }
+}
