@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Raiyan Islam Rafi | Portfolio</title>
+    <meta name="description" content="Raiyan Islam Rafi: Global Management student at Shinhan University, South Korea. Interactive 3D portfolio." />
+    <meta name="theme-color" content="#f5e6d0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#120f15" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content="Raiyan Islam Rafi | Portfolio" />
+    <meta property="og:description" content="Global Management student at Shinhan University. Scroll to take a Nissan GT-R apart and read the story." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#about">Skip to content</a>
+
+    <header id="hero" class="hero">
+      <h1>Raiyan<br />Islam Rafi</h1>
+      <p>Global Management student at Shinhan University. Cars are my main interest.</p>
+    </header>
+
+    <canvas id="gl" class="gl-canvas" role="img" aria-label="3D Nissan GT-R that drives in and comes apart as you scroll"></canvas>
+    <div id="track" class="track" aria-hidden="true"></div>
+
+    <main id="content">
+      <section class="panel" id="about" data-step="1" aria-labelledby="h-about">
+        <h2 id="h-about">About me</h2>
+        <p>I’m a first-year Global Management student at Shinhan University in South Korea. I’m from Bangladesh and moved to Korea in 2026.</p>
+        <p class="gl-only"><small>Click any part of the car to jump to its story.</small></p>
+      </section>
+
+      <section class="panel" id="drive" data-step="2" aria-labelledby="h-drive">
+        <h2 id="h-drive">What drives me</h2>
+        <p>I wanted to study automobile engineering, and cars are still the subject I enjoy most.</p>
+        <p>Now I study how companies run across borders. I like understanding how complex machines and organisations work.</p>
+      </section>
+
+      <section class="panel" id="education" data-step="3" aria-labelledby="h-edu">
+        <h2 id="h-edu">Education</h2>
+        <ul>
+          <li><b>Shinhan University</b>, B.A. Global Management, 2026 to 2030 (expected)</li>
+          <li>University English program (EAP), 2026</li>
+          <li><b>Uttara School and College</b>, HSC 2022, GPA 4.67 / 5.00</li>
+          <li><b>Uttara School</b>, SSC 2020, GPA 4.89 / 5.00</li>
+        </ul>
+      </section>
+
+      <section class="panel" id="projects" data-step="4" aria-labelledby="h-proj">
+        <h2 id="h-proj">Research and projects</h2>
+        <p><b>Regulatory Distance and Software Architecture</b> (in progress). How multinational companies set up AI systems under different AI rules in the EU, South Korea, China, and the US.</p>
+        <p><b>Social media user data analysis.</b> A 16-slide group presentation with bar, pie, and line charts.</p>
+      </section>
+
+      <section class="panel" id="goals" data-step="5" aria-labelledby="h-goals">
+        <h2 id="h-goals">Where I’m heading</h2>
+        <p>I’m building an international career and plan to move to Europe.</p>
+        <ul>
+          <li>Bengali: native</li>
+          <li>English: university study, IELTS 5.5</li>
+          <li>Research, quantitative analysis, presentations</li>
+        </ul>
+        <p><small>Looking for internships in international business and analysis.</small></p>
+      </section>
+    </main>
+
+    <nav id="steps" class="steps" aria-label="Sections"></nav>
+
+    <div id="paint" class="paint gl-only" role="radiogroup" aria-label="Car paint colour"></div>
+
+    <div id="tip" class="tip" aria-hidden="true"></div>
+    <p id="hint" class="hint gl-only">Scroll to take the car apart</p>
+    <div id="loader" class="loader" role="status" aria-live="polite"><span class="loader-bar"><i></i></span><span class="loader-text">Loading car…</span></div>
+
+    <footer class="credits">
+      <p>© Raiyan Islam Rafi. 3D model: <a href="https://sketchfab.com/3d-models/nissan-gt-r-5f5781614c6f4ff4b7cb1d3cff9d931c" rel="noopener">“Nissan GT-R” by iSteven</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="noopener">CC BY-NC 4.0</a>.</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

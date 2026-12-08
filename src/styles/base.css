@@ -1,0 +1,76 @@
+/* Design tokens, reset and typography.
+   Light: warm showroom sand. Dark: plum night garage. Accent: Bayside blue. */
+:root {
+  color-scheme: light dark;
+  --bg1: #f5e6d0;
+  --bg2: #c8a888;
+  --ink: #1b2129;
+  --mute: #47525e;
+  --panel: rgba(255, 255, 255, 0.84);
+  --acc: #1b4fd8;
+  --line: rgba(27, 33, 41, 0.2);
+  --radius: 8px;
+  --font-display: 'Barlow Condensed', Impact, 'Arial Narrow', sans-serif;
+  --font-body: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg1: #2b2230;
+    --bg2: #120f15;
+    --ink: #eef1f5;
+    --mute: #b0bac6;
+    --panel: rgba(18, 24, 33, 0.86);
+    --acc: #8aaeff;
+    --line: rgba(238, 241, 245, 0.22);
+  }
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg1: #2b2230;
+  --bg2: #120f15;
+  --ink: #eef1f5;
+  --mute: #b0bac6;
+  --panel: rgba(18, 24, 33, 0.86);
+  --acc: #8aaeff;
+  --line: rgba(238, 241, 245, 0.22);
+}
+:root[data-theme='light'] { color-scheme: light; }
+
+*,
+*::before,
+*::after { box-sizing: border-box; min-width: 0; }
+
+html { scroll-padding-top: var(--safe-top); background: var(--bg2); }
+
+body {
+  margin: 0;
+  padding-top: var(--safe-top);
+  padding-bottom: var(--safe-bottom);
+  background: var(--bg2);
+  background: linear-gradient(var(--bg1), var(--bg2)) fixed;
+  color: var(--ink);
+  font: 400 17px/1.55 var(--font-body);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2 { font-family: var(--font-display); font-weight: 700; text-wrap: balance; }
+a { color: var(--acc); }
+small { color: var(--mute); font-size: 15px; }
+
+:focus-visible { outline: 3px solid var(--acc); outline-offset: 3px; }
+
+.skip {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 10;
+  padding: 10px 14px;
+  background: var(--ink);
+  color: var(--bg1);
+  border-radius: var(--radius);
+}
+.skip:focus { top: calc(12px + var(--safe-top)); }

@@ -1,0 +1,60 @@
+/* Two layouts:
+   - default (no JS, no WebGL, or model failed): a normal readable page.
+   - html.gl: fixed 3D stage, panels fade in over the car as you scroll. */
+
+/* ---------- Static document (fallback) ---------- */
+.hero { padding: 64px 5vw 24px; }
+.hero h1 { margin: 0; font-size: clamp(64px, 12.5vw, 210px); line-height: 0.85; letter-spacing: -0.01em; }
+.hero p { margin: 20px 0 0; max-width: 34ch; color: var(--mute); font-size: clamp(17px, 2vw, 22px); }
+
+html:not(.gl) :is(.gl-canvas, .track, .gl-only, .tip, .steps, .paint) { display: none; }
+
+#content { padding: 0 5vw 24px; display: grid; gap: 16px; max-width: 760px; }
+
+.credits { padding: 24px 5vw calc(24px + var(--safe-bottom)); color: var(--mute); font-size: 14px; }
+.credits p { margin: 0; }
+
+/* ---------- 3D stage ---------- */
+.gl .gl-canvas { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 1; touch-action: pan-y; }
+.gl .track { height: 600vh; }
+
+.gl .hero {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 5vw;
+  pointer-events: none;
+}
+
+.gl #content { display: contents; }
+
+.gl .credits {
+  position: fixed;
+  z-index: 2;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s;
+}
+.gl .credits.on { opacity: 1; visibility: visible; }
+
+.hint {
+  position: fixed;
+  z-index: 2;
+  left: 5vw;
+  bottom: calc(22px + var(--safe-bottom));
+  margin: 0;
+  color: var(--mute);
+  font-size: 15px;
+}
+
+@media (max-width: 700px) {
+  .gl .hint { display: none; }
+  .gl .credits { font-size: 13px; top: calc(64px + var(--safe-top)); bottom: auto; padding: 0 16px; }
+}
